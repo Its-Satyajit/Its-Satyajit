@@ -126,56 +126,56 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 45.62%
+        TypeScript 45.40%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 14.35%
+        Rust 14.77%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3D6117" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TeX 13.26%
+        TeX 13.20%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#555555" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C 8.21%
+        C 8.17%
       </text>
     </g>
   </g><g transform="translate(0, 128)">
     <g class="stagger" style="animation-delay: 1050ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 5.51%
+        JavaScript 5.48%
       </text>
     </g>
   </g><g transform="translate(0, 160)">
     <g class="stagger" style="animation-delay: 1200ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 4.71%
+        CSS 4.68%
       </text>
     </g>
   </g><g transform="translate(0, 192)">
     <g class="stagger" style="animation-delay: 1350ms">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Go 4.23%
+        Go 4.21%
       </text>
     </g>
   </g><g transform="translate(0, 224)">
     <g class="stagger" style="animation-delay: 1500ms">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin 4.11%
+        Kotlin 4.09%
       </text>
     </g>
   </g>
@@ -186,8 +186,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="45.62"
-          d="M 132.06542537272102 171.20096176088998 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
+          size="45.4"
+          d="M 132.817758206632 170.9829013776513 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
           stroke="#3178c6"
           fill="none"
           stroke-width="12">
@@ -197,8 +197,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="14.35"
-          d="M 83.4453092873265 162.57366531594968 A 56.66666666666667 56.66666666666667 0 0 0 132.06542537272102 171.20096176088998"
+          size="14.77"
+          d="M 82.87106313009679 162.15257979051302 A 56.66666666666667 56.66666666666667 0 0 0 132.817758206632 170.9829013776513"
           stroke="#dea584"
           fill="none"
           stroke-width="12">
@@ -208,8 +208,8 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="13.26"
-          d="M 60.35007111227674 122.95571876331685 A 56.66666666666667 56.66666666666667 0 0 0 83.4453092873265 162.57366531594968"
+          size="13.2"
+          d="M 60.29692924431912 122.46009518928619 A 56.66666666666667 56.66666666666667 0 0 0 82.87106313009679 162.15257979051302"
           stroke="#3D6117"
           fill="none"
           stroke-width="12">
@@ -219,8 +219,8 @@
        <g class="stagger" style="animation-delay: 900ms">
         <path
           data-testid="lang-donut"
-          size="8.21"
-          d="M 64.57609894417149 94.35783735046871 A 56.66666666666667 56.66666666666667 0 0 0 60.35007111227674 122.95571876331685"
+          size="8.17"
+          d="M 64.71729675367841 94.03098517141186 A 56.66666666666667 56.66666666666667 0 0 0 60.29692924431912 122.46009518928619"
           stroke="#555555"
           fill="none"
           stroke-width="12">
@@ -230,8 +230,8 @@
        <g class="stagger" style="animation-delay: 1000ms">
         <path
           data-testid="lang-donut"
-          size="5.51"
-          d="M 75.2367829653077 78.00562881713421 A 56.66666666666667 56.66666666666667 0 0 0 64.57609894417149 94.35783735046871"
+          size="5.48"
+          d="M 75.40722326055567 77.82378519619598 A 56.66666666666667 56.66666666666667 0 0 0 64.71729675367841 94.03098517141186"
           stroke="#f1e05a"
           fill="none"
           stroke-width="12">
@@ -241,8 +241,8 @@
        <g class="stagger" style="animation-delay: 1100ms">
         <path
           data-testid="lang-donut"
-          size="4.71"
-          d="M 88.31277942681791 67.60376632943576 A 56.66666666666667 56.66666666666667 0 0 0 75.2367829653077 78.00562881713421"
+          size="4.68"
+          d="M 88.43617736409554 67.53266026734556 A 56.66666666666667 56.66666666666667 0 0 0 75.40722326055567 77.82378519619598"
           stroke="#663399"
           fill="none"
           stroke-width="12">
@@ -252,8 +252,8 @@
        <g class="stagger" style="animation-delay: 1200ms">
         <path
           data-testid="lang-donut"
-          size="4.23"
-          d="M 102.19523191589847 61.87899754883168 A 56.66666666666667 56.66666666666667 0 0 0 88.31277942681791 67.60376632943576"
+          size="4.21"
+          d="M 102.26409153948691 61.860855470981825 A 56.66666666666667 56.66666666666667 0 0 0 88.43617736409554 67.53266026734556"
           stroke="#00ADD8"
           fill="none"
           stroke-width="12">
@@ -263,8 +263,8 @@
        <g class="stagger" style="animation-delay: 1300ms">
         <path
           data-testid="lang-donut"
-          size="4.11"
-          d="M 116.66666666666666 60 A 56.66666666666667 56.66666666666667 0 0 0 102.19523191589847 61.87899754883168"
+          size="4.09"
+          d="M 116.66666666666666 60 A 56.66666666666667 56.66666666666667 0 0 0 102.26409153948691 61.860855470981825"
           stroke="#A97BFF"
           fill="none"
           stroke-width="12">
